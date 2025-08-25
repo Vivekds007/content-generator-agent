@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+env/
+.venv/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# Model / data files
+*.bin
+*.pt
+*.onnx
+*.h5
+*.ckpt
+*.safetensors
+
+# IDE files
+.vscode/
+.idea/
+
+# Other system-specific
+*.swp
